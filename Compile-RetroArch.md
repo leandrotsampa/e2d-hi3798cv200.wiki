@@ -1,23 +1,23 @@
-## Obter Código Fonte
+## Get Source Code
 ```shell
 cd /opt
 git clone https://github.com/libretro/RetroArch.git --branch v1.9.0 --single-branch
 ```
 
-## Configurar Antes de Compilar
+## Config Before Compile
 ```shell
 cd RetroArch
 
-# Baixar Patch para STB
+# Download Patch for STB
 wget http://shorturl.at/qyGNW -O retroarch_on_enigma2.diff
 
-# Aplicar Patch para STB
+# Apply Patch for STB
 git apply retroarch_on_enigma2.diff
 
-# Definir CFLAGS
+# Set CFLAGS
 export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
 
-# Configurar
+# Configure
 ./configure --prefix=/usr \
             --enable-xmb \
             --enable-libusb \
@@ -40,11 +40,11 @@ export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-wit
             --disable-wayland
 ```
 
-## Compilando
+## Compiling
 ```shell
-# Compilar
+# Compile
 make HAVE_NEON=1
 
-# Instalar
+# Install
 make install
 ```
