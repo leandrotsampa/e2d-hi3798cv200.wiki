@@ -1,10 +1,10 @@
-## Obter Código Fonte
+## Get Source Code
 ```shell
 cd /opt
 git clone https://github.com/tvheadend/tvheadend.git
 ```
 
-## Configurar Antes de Compilar
+## Config Before Compile
 ```shell
 cd tvheadend
 ./configure --prefix=/usr \
@@ -31,11 +31,11 @@ cd tvheadend
             --disable-libopus
 ```
 
-## Compilando
+## Compiling
 ```shell
-# Compilar
+# Compile
 make
 
-# Instalar
+# Install
 make install
 ```
