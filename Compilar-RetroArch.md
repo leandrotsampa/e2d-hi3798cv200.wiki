@@ -14,9 +14,6 @@ wget http://shorturl.at/qyGNW -O retroarch_on_enigma2.diff
 # Aplicar Patch para STB
 git apply retroarch_on_enigma2.diff
 
-# Definir Suporte a Neon
-export HAVE_NEON=1
-
 # Definir CFLAGS
 export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
 
@@ -46,7 +43,7 @@ export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-wit
 ## Compilando
 ```shell
 # Compilar
-make
+make HAVE_NEON=1
 
 # Instalar
 make install
