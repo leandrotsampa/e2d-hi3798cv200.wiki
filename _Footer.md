@@ -1,4 +1,4 @@
-[[Extrair arquivos do arquivo IMG]]
+[[Extract files from the IMG file]]
 
 [[Compile RetroArch]]
 
