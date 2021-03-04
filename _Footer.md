@@ -1,5 +1,7 @@
 [[Mount IMG File]] or try old [[Extract files from the IMG file]]
 
+[[Compile Kodi]]
+
 [[Compile RetroArch]]
 
 [[Compile TVHeadEnd]]
