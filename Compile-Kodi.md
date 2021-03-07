@@ -13,12 +13,15 @@ mkdir build
 cd build
 
 # Configure
+export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
+export CPPFLAGS=$CFLAGS
+
 cmake -DCMAKE_INSTALL_PREFIX=/usr \
       -DCMAKE_INSTALL_LIBDIR=/usr/lib \
       -DCORE_SYSTEM_NAME=linux \
       -DCORE_PLATFORM_NAME=hisilicon \
       -DHISILICON_RENDER_SYSTEM=gles \
-      -DENABLE_NEON=OFF \
+      -DENABLE_NEON=ON \
       -DENABLE_EVENTCLIENTS=ON \
       -DENABLE_INTERNAL_RapidJSON=ON \
       -DENABLE_INTERNAL_FMT=ON \
