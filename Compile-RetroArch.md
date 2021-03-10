@@ -9,7 +9,7 @@ git clone https://github.com/libretro/RetroArch.git --branch v1.9.0 --single-bra
 cd RetroArch
 
 # Download Patch for STB
-wget http://shorturl.at/qyGNW -O retroarch_on_enigma2.diff
+wget https://gist.githubusercontent.com/leandrotsampa/48ccad44ec138afa5da7460703366ae2/raw/94cb51168a29e233ec169e15b49349ae3aea07db/retroarch_on_enigma2.diff -O retroarch_on_enigma2.diff
 
 # Apply Patch for STB
 git apply retroarch_on_enigma2.diff
