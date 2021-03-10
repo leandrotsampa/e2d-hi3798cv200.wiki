@@ -13,7 +13,7 @@ mkdir build
 cd build
 
 # Configure
-export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
+export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfloat-abi=hard -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
 export CPPFLAGS=$CFLAGS
 
 cmake -DCMAKE_INSTALL_PREFIX=/usr \
@@ -33,7 +33,7 @@ cmake -DCMAKE_INSTALL_PREFIX=/usr \
       -DENABLE_OPTICAL=OFF \
       -DENABLE_APP_AUTONAME=OFF \
       -DENABLE_CEC=OFF \
-      -DVERBOSE=ON ..
+      -DVERBOSE=OFF ..
 ```
 
 ## Compiling
