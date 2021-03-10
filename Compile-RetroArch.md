@@ -15,7 +15,8 @@ wget https://gist.githubusercontent.com/leandrotsampa/48ccad44ec138afa5da7460703
 git apply retroarch_on_enigma2.diff
 
 # Set CFLAGS
-export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
+export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfloat-abi=hard -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
+export CPPFLAGS=$CFLAGS
 
 # Configure
 ./configure --prefix=/usr \
