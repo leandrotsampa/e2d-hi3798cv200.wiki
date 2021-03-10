@@ -17,10 +17,9 @@ export CPPFLAGS=$CFLAGS
             --enable-libav \
             --enable-tvhcsa \
             --enable-hdhomerun_client \
-            --disable-cwc \
+            --enable-cwc \
             --disable-dvben50221 \
             --disable-avahi \
-            --disable-dbus_1 \
             --disable-inotify \
             --disable-v4l \
             --disable-ffmpeg_static \
