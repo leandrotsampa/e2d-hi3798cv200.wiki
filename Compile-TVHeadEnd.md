@@ -7,6 +7,11 @@ git clone https://github.com/tvheadend/tvheadend.git
 ## Config Before Compile
 ```shell
 cd tvheadend
+
+# Configure
+export CFLAGS="-march=armv7ve -mtune=cortex-a53 -mfloat-abi=hard -mfpu=neon-vfpv4 -mvectorize-with-neon-quad"
+export CPPFLAGS=$CFLAGS
+
 ./configure --prefix=/usr \
             --enable-omx \
             --enable-libav \
